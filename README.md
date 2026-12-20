@@ -1,1 +1,2 @@
-# CS-350
+# CS 305 Software Security
+# Zachary Russo
